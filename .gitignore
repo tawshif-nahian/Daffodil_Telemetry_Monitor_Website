@@ -1,0 +1,28 @@
+# Node.js & Frontend builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment files (never push secret keys to GitHub)
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local SQLite database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite

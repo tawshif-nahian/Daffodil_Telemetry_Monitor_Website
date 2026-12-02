@@ -1,0 +1,75 @@
+/**
+ * What it does: Defines the single Master Design System (colors and typography) using CSS variables and Tailwind v4 `@theme` tokens.
+ * Who uses it: Loaded globally by `frontend/src/main.jsx` so every UI component shares semantic color names.
+ * What it talks to: Pure stylesheet (does not talk to any backend or database).
+ */
+
+@import "tailwindcss";
+
+:root {
+  /* Core Layout & Editorial Surfaces */
+  --color-bg: #F5F1E9;
+  --color-surface: #EDE8DF;
+  --color-text-primary: #191713;
+  --color-text-secondary: #777168;
+  --color-border: #E7E0D4;
+
+  /* Brand Accent & White */
+  --color-accent: #A83212;
+  --color-accent-hover: #89270F;
+  --color-white: #FFFFFF;
+
+  /* Hardware Device Series Colors */
+  --color-device-1: #397D9A;
+  --color-device-2: #B97839;
+  --color-device-3: #5B6B8A;
+
+  /* Operational Status Colors */
+  --color-status-online: #287653;
+  --color-status-warning: #C18A2C;
+  --color-status-offline: #777168;
+
+  /* Typography Families */
+  --font-heading: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+@theme {
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-border: var(--color-border);
+
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-white: var(--color-white);
+
+  --color-device-1: var(--color-device-1);
+  --color-device-2: var(--color-device-2);
+  --color-device-3: var(--color-device-3);
+
+  --color-status-online: var(--color-status-online);
+  --color-status-warning: var(--color-status-warning);
+  --color-status-offline: var(--color-status-offline);
+
+  --font-heading: var(--font-heading);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-heading);
+}
